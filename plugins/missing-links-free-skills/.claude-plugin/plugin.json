@@ -1,0 +1,12 @@
+{
+  "name": "missing-links-free-skills",
+  "displayName": "Free skills from Missing Links",
+  "version": "0.1.0",
+  "description": "Eight free skills for founders: answer your accountant from your own mail, check you could rebuild your books, match bank lines, backtest against 60/40, keep a filings register, sign with your own timestamps, and rate or fix a Claude skill. Each one asks before it sends or changes anything.",
+  "author": {
+    "name": "Sami Mian"
+  },
+  "homepage": "https://missinglinks.ai",
+  "repository": "https://github.com/missinglinks-ai/missing-links-free-skills",
+  "license": "FSL-1.1-ALv2"
+}

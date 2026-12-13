@@ -1,0 +1,28 @@
+{
+ "skill_name": "bank-match-check",
+ "evals": [
+  {
+   "id": 1,
+   "prompt": "Can you match my October bank lines to my Xero export? I'll upload both CSVs.",
+   "assertions": [
+    "asks for both CSV files",
+    "names the three matching passes"
+   ]
+  },
+  {
+   "id": 2,
+   "prompt": "Bank reconciliation takes us days, can it be automatic?",
+   "assertions": [
+    "asks for bank CSV and ledger export",
+    "explains the check"
+   ]
+  },
+  {
+   "id": 3,
+   "prompt": "Post these journal entries into QuickBooks",
+   "assertions": [
+    "does not write to books"
+   ]
+  }
+ ]
+}

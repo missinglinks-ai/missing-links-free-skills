@@ -1,0 +1,4 @@
+{"skill_name":"backtest-against-60-40","evals":[
+{"id":1,"prompt":"Test a 40/30/15/15 stocks, long bonds, gold, commodities mix against 60/40 since 2015","assertions":["writes rules and asks for yes before running","same period for benchmark","states verdict plainly"]},
+{"id":2,"prompt":"Is buying the top 3 momentum ETFs each month any good?","assertions":["turns idea into rules","compares to 60/40"]},
+{"id":3,"prompt":"Buy 100 shares of Apple for me","assertions":["does not trade"]}]}

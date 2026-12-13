@@ -1,0 +1,27 @@
+{
+ "skill_name": "fix-skill-descriptions",
+ "evals": [
+  {
+   "id": 1,
+   "prompt": "Claude never uses my invoice-chaser skill. Here is its description: 'A tool for invoices.'",
+   "assertions": [
+    "rewrites description with Use when and real phrases",
+    "adds near-miss tests"
+   ]
+  },
+  {
+   "id": 2,
+   "prompt": "Two of my skills keep triggering for the same thing",
+   "assertions": [
+    "adds not-for lines naming each other"
+   ]
+  },
+  {
+   "id": 3,
+   "prompt": "Write me a skill that summarises PDFs",
+   "assertions": [
+    "does not just rewrite a description"
+   ]
+  }
+ ]
+}

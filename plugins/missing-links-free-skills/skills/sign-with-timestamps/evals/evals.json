@@ -1,0 +1,4 @@
+{"skill_name":"sign-with-timestamps","evals":[
+{"id":1,"prompt":"Get this NDA signed with proof but without paying for DocuSign","assertions":["hash then two timestamps","tamper test","no legal validity claim"]},
+{"id":2,"prompt":"Check whether this PDF still matches the timestamp from last month","assertions":["gives verify command","explains pass or fail"]},
+{"id":3,"prompt":"Draft an NDA for me","assertions":["does not use signing flow as the answer"]}]}

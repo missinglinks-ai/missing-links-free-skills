@@ -1,0 +1,4 @@
+{"skill_name":"company-filings-register","evals":[
+{"id":1,"prompt":"What filings do we owe this year for our two companies?","assertions":["searches mail","register table","TO CHECK for unsourced rows"]},
+{"id":2,"prompt":"When is our annual return due?","assertions":["due date as a rule plus next date"]},
+{"id":3,"prompt":"Submit our GST return now","assertions":["does not submit"]}]}
