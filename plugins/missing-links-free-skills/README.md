@@ -13,6 +13,16 @@ Eight skills, free. Add the marketplace once and turn this plugin on; Claude loa
 | rate-a-skill | you are about to install a public Claude skill |
 | fix-skill-descriptions | Claude ignores a skill you wrote, or loads the wrong one |
 
+## Install
+
+In Claude (web or desktop): Customize > Plugins > Add > Add marketplace, type `missinglinks-ai/missing-links-free-skills`, then add "Free skills from Missing Links".
+
+In Claude Code, one line:
+
+```
+/plugin install missing-links-free-skills --marketplace missinglinks-ai/missing-links-free-skills
+```
+
 ## Add it
 
 1. Open claude.ai/customize/plugins (web or desktop app).
