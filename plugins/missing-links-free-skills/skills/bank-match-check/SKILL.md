@@ -1,6 +1,6 @@
 ---
 name: bank-match-check
-description: Use when bank reconciliation is eating your time in Xero or QuickBooks, or you want to know if it could run automatically. Matches every bank line in a CSV to your ledger export, flags what does not match, and times the run. Not for posting entries into your accounting app.
+description: "Use when bank reconciliation is eating your time in Xero or QuickBooks, or you want to know if it could run automatically. Matches every bank line in a CSV to your ledger export, flags what does not match, and times the run. Not for posting entries into your accounting app."
 ---
 
 # Bank match check

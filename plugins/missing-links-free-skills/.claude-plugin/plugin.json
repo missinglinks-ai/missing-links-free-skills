@@ -8,5 +8,7 @@
   },
   "homepage": "https://missinglinks.ai",
   "repository": "https://github.com/missinglinks-ai/missing-links-free-skills",
-  "license": "FSL-1.1-ALv2"
+  "license": "FSL-1.1-ALv2",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://missinglinks.ai/privacy"
 }

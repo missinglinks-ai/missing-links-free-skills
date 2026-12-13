@@ -1,6 +1,6 @@
 ---
 name: answer-my-accountant
-description: Use when your accountant or bookkeeper sends a query list, asks "what was this payment for", or chases missing invoices or receipts. Finds each payment and document in your own Gmail or Outlook and drafts one complete reply for you to approve. Not for doing the bookkeeping itself or filing tax returns.
+description: "Use when your accountant or bookkeeper sends a query list, asks \"what was this payment for\", or chases missing invoices or receipts. Finds each payment and document in your own Gmail or Outlook and drafts one complete reply for you to approve. Not for doing the bookkeeping itself or filing tax returns."
 ---
 
 # Answer my accountant

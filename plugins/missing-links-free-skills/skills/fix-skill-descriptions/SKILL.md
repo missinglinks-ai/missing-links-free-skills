@@ -1,6 +1,6 @@
 ---
 name: fix-skill-descriptions
-description: Use when Claude ignores a skill you already wrote or loads the wrong one. Rewrites the skill's description line and tests old versus new on real phrases like "where are we" or "what's blocked". Not for writing a new skill or its body.
+description: "Use when Claude ignores a skill you already wrote or loads the wrong one. Rewrites the skill's description line and tests old versus new on real phrases like \"where are we\" or \"what's blocked\". Not for writing a new skill or its body."
 ---
 
 # Fix skill descriptions

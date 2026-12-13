@@ -1,6 +1,6 @@
 ---
 name: sign-with-timestamps
-description: Use when you want an existing NDA or contract signed with your own proof of exactly what was signed and when, without paying a signing vendor. Fingerprints the PDF with SHA-256, gets free RFC 3161 timestamps and checks they catch tampering. Needs a terminal or Claude Code. Not legal advice, not for drafting the document, and not for documents that legally need a qualified e-signature.
+description: "Use when you want an existing NDA or contract signed with your own proof of exactly what was signed and when, without paying a signing vendor. Fingerprints the PDF with SHA-256, gets free RFC 3161 timestamps and checks they catch tampering. Needs a terminal or Claude Code. Not legal advice, not for drafting the document, and not for documents that legally need a qualified e-signature."
 ---
 
 # Sign with your own proof

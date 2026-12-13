@@ -1,6 +1,6 @@
 ---
 name: company-filings-register
-description: Use when you ask "what filings do we owe", "when is our annual return due" or want every government, tax and regulator filing for your companies in one list. Searches Gmail or Outlook for past receipts and reminders and builds a register with portal, due date rule, login method and who files. Not for submitting filings.
+description: "Use when you ask \"what filings do we owe\", \"when is our annual return due\" or want every government, tax and regulator filing for your companies in one list. Searches Gmail or Outlook for past receipts and reminders and builds a register with portal, due date rule, login method and who files. Not for submitting filings."
 ---
 
 # Company filings register

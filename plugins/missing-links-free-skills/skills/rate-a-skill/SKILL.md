@@ -1,6 +1,6 @@
 ---
 name: rate-a-skill
-description: Use when you are about to install a public Claude skill, say "is this skill any good" or "is it safe", or want to review one you wrote. Reads every file for safety first, then scores it 0 to 30 on six criteria from Anthropic's and agentskills.io's guidance. Not for rewriting the skill (use fix-skill-descriptions for its trigger line).
+description: "Use when you are about to install a public Claude skill, say \"is this skill any good\" or \"is it safe\", or want to review one you wrote. Reads every file for safety first, then scores it 0 to 30 on six criteria from Anthropic's and agentskills.io's guidance. Not for rewriting the skill (use fix-skill-descriptions for its trigger line)."
 ---
 
 # Rate a skill out of 30

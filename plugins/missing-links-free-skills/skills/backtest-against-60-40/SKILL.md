@@ -1,6 +1,6 @@
 ---
 name: backtest-against-60-40
-description: Use when you say "backtest this", "would this have worked" or "test my portfolio" before real money goes in. Runs the idea against a plain 60/40 stocks and bonds mix on QuantConnect or on price CSV files and says plainly which won. Not investment advice, not for live trading.
+description: "Use when you say \"backtest this\", \"would this have worked\" or \"test my portfolio\" before real money goes in. Runs the idea against a plain 60/40 stocks and bonds mix on QuantConnect or on price CSV files and says plainly which won. Not investment advice, not for live trading."
 ---
 
 # Backtest against 60/40 first

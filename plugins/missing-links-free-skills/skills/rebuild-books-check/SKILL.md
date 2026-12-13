@@ -1,6 +1,6 @@
 ---
 name: rebuild-books-check
-description: Use when you want to know if you could keep your own books, or before asking your accountant to "review instead of do". Rebuilds a past year's published statements from the accountant's own trial balance in Excel or PDF and shows every line that differs. Not for tax returns or live bookkeeping.
+description: "Use when you want to know if you could keep your own books, or before asking your accountant to \"review instead of do\". Rebuilds a past year's published statements from the accountant's own trial balance in Excel or PDF and shows every line that differs. Not for tax returns or live bookkeeping."
 ---
 
 # Rebuild your books check
