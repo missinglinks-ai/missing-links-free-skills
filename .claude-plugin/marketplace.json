@@ -4,14 +4,14 @@
     "name": "Sami Mian"
   },
   "metadata": {
-    "description": "Eight free founder skills for Claude from Missing Links."
+    "description": "Nine free founder skills for Claude from Missing Links."
   },
   "plugins": [
     {
       "name": "missing-links-free-skills",
       "source": "./plugins/missing-links-free-skills",
       "category": "productivity",
-      "description": "Eight free founder skills: accountant replies, books and bank checks, 60/40 backtest, filings register, timestamp signing, and rating or fixing Claude skills."
+      "description": "Nine free founder skills: your AI's memory in your own drive, accountant replies, books and bank checks, 60/40 backtest, filings register, timestamp signing, and rating or fixing Claude skills."
     }
   ]
 }

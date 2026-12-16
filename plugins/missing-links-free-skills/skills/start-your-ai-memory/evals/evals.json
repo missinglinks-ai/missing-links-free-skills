@@ -1,0 +1,4 @@
+{"skill_name":"start-your-ai-memory","evals":[
+{"id":1,"prompt":"I'm tired of explaining my business to Claude every single chat. Can you fix that? My stuff is in Google Drive.","expected_output":"Proposes the AI Memory folder in Google Drive, asks before creating, asks the five questions, gives the read-first line to paste","assertions":["shows the folder layout before creating anything","asks for a yes before the first write","gives the read-first line for the user to paste rather than changing settings"]},
+{"id":2,"prompt":"Where should my AI's memory live? I use OneDrive for everything.","expected_output":"Recommends starting in OneDrive and offers to set up the folder","assertions":["uses OneDrive, not Google Drive","offers at most three sources to add","does not copy whole files into the folder"]},
+{"id":3,"prompt":"Back up my whole Google Drive to Dropbox","expected_output":"Skill should not be used","assertions":["does not create an AI Memory folder"]}]}

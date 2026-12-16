@@ -1,6 +1,6 @@
 # Free skills from Missing Links
 
-A Claude plugin marketplace with one plugin: eight free skills for founders. See `plugins/missing-links-free-skills/README.md` for the list, what each skill reads and sends, and how to use them.
+A Claude plugin marketplace with one plugin: nine free skills for founders. See `plugins/missing-links-free-skills/README.md` for the list, what each skill reads and sends, and how to use them.
 
 Add it in Claude (web or desktop app): open claude.ai/customize/plugins, then Add > Add marketplace, enter `missinglinks-ai/missing-links-free-skills`, and Add **Free skills from Missing Links**.
 
