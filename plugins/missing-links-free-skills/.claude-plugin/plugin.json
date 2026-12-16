@@ -1,8 +1,8 @@
 {
   "name": "missing-links-free-skills",
   "displayName": "Free skills from Missing Links",
-  "version": "0.1.0",
-  "description": "Eight free skills for founders: answer your accountant from your own mail, check you could rebuild your books, match bank lines, backtest against 60/40, keep a filings register, sign with your own timestamps, and rate or fix a Claude skill. Each one asks before it sends or changes anything.",
+  "version": "0.2.0",
+  "description": "Nine free skills for founders: start your AI's memory in your own Drive or OneDrive, answer your accountant from your own mail, check you could rebuild your books, match bank lines, backtest against 60/40, keep a filings register, sign with your own timestamps, and rate or fix a Claude skill. Each one asks before it sends or changes anything.",
   "author": {
     "name": "Sami Mian"
   },

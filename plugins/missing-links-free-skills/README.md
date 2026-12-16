@@ -1,9 +1,10 @@
 # Free skills from Missing Links
 
-Eight skills, free. Add the marketplace once and turn this plugin on; Claude loads each skill when your words match it.
+Nine skills, free. Add the marketplace once and turn this plugin on; Claude loads each skill when your words match it.
 
 | Skill | Use it when |
 | --- | --- |
+| start-your-ai-memory | you're tired of re-explaining yourself to Claude every chat |
 | answer-my-accountant | your accountant sends a query list or chases receipts |
 | rebuild-books-check | you want to know if you could keep your own books |
 | bank-match-check | bank reconciliation eats your time |
